@@ -1,0 +1,13 @@
+// mengakses objek head
+document.head;
+
+// mengakses objek body
+document.body;
+
+// melihat panjang judul pada objek title
+document.title.length
+
+<div id="tutorial"></div>
+
+// memilih elemen dengan id 'tutorial'
+var tutorial = document.getElementById('tutorial');
